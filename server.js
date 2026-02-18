@@ -63,7 +63,7 @@ app.get("/students", (req, res) => {
 app.post("/courses", (req, res) => {
   const { course_name, course_code, credit_hours } = req.body;
 
-//   const sql = "INSERT INTO courses (course_name, course_code, credit_hours) VALUES (?, ?, ?)";
+ const sql = "INSERT INTO courses (course_name, course_code, credit_hours) VALUES (?, ?, ?)";
 
   db.query(sql, [course_name, course_code, credit_hours], (err, result) => {
     if (err) {
